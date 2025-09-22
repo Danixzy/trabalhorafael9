@@ -1,0 +1,10 @@
+Questões respondidas
+
+O que acontece com a ordem das mensagens exibidas?
+A saída não segue uma ordem fixa: as mensagens da corrotina e da função normal aparecem intercaladas, dependendo do agendamento feito pelo runtime do Go.
+
+Por que as mensagens da corrotina e da função normal se intercalam?
+Porque a palavra-chave go cria uma goroutine, que é executada de forma concorrente. O escalonador do Go alterna a execução entre a rotina principal e a corrotina, permitindo que ambas avancem em paralelo.
+
+Relação com a definição de corrotinas (Capítulo 9):
+Corrotinas são rotinas que podem ser suspensas e retomadas, permitindo execução concorrente dentro do mesmo programa. No Go, cada corrotina roda de forma independente, possibilitando sobreposição de tarefas sem precisar de múltiplas threads explícitas.

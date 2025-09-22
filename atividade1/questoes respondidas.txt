@@ -1,0 +1,13 @@
+3. Questões respondidas
+
+Qual a diferença observada entre as duas versões?
+Na versão por valor, a variável não é alterada fora da função. Já na versão por referência, a variável original é modificada.
+
+Por que o valor da variável só se altera na versão por referência?
+Porque ao passar por valor, o subprograma recebe apenas uma cópia da variável, e qualquer alteração acontece apenas dentro da função. Já ao passar por referência, o subprograma recebe o endereço de memória da variável, permitindo alterar o valor original.
+
+Relação com as estratégias de passagem de parâmetros do Capítulo 9:
+
+Por valor: seguro, pois protege a variável original, mas não permite alterações fora do subprograma.
+
+Por referência: mais eficiente quando queremos modificar dados diretamente (ou trabalhar com grandes estruturas), mas exige cuidado, pois altera a variável original.
